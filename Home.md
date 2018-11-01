@@ -1,3 +1,9 @@
+# [See GitBook](https://twinfan.gitbook.io/livetraffic/) for latest documentation
+[Documentation has moved to GitBook](https://twinfan.gitbook.io/livetraffic/)...that's easier to maintain for end user documentation.
+This Wiki might become the developer's documentation sooner or later.
+
+***
+
 # LiveTraffic
 LiveTraffic is (going to be) a plugin for the flight simulator [X-Plane](https://www.x-plane.com) to show real life traffic, based on publicly available live flight data, as additional planes within X-Plane.
 
